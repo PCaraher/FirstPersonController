@@ -1,0 +1,17 @@
+{
+	"name": "com.caraher.fpcontroller",
+	"displayName": "FP Controller",
+	"version": "1.0.0",
+	"unity": "2022.3",
+	"description": "A simple first person controller with controller support and interactables system",
+	"keywords": [
+		"upm",
+		"package",
+		"firstperson",
+		"controller"
+	],
+	"author": {
+		"name": "Philip Caraher",
+		"url": "https://pcaraher.github.io"
+	}
+}
